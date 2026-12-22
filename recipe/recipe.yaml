@@ -1,5 +1,5 @@
 context:
-  version: "2.2"
+  version: "2-3"
 
 package:
   name: vmc
@@ -7,10 +7,10 @@ package:
 
 source:
   url: https://github.com/vmc-project/vmc/archive/refs/tags/v${{ version | replace(".", "-") }}.tar.gz
-  sha256: 6da6a32352c5a3eb62d07aed92414a0baf2793f6ec0630402e3df7fcb1b73d7b
+  sha256: cbb125f3d05a61105d023e606b9578cffbce12eb391c514bf11700b77aab5aec
 
 build:
-  number: 5
+  number: 0
   skip:
     - win
   script: build.sh
